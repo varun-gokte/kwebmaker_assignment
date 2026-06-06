@@ -318,6 +318,10 @@ export default function HeroSection() {
           transform: translateX(-50%);
           z-index: 5;
           animation: arrowBounce 1.6s ease-in-out infinite;
+          background: none;
+          border: none;
+          cursor: pointer;
+          padding: 0;
         }
         @keyframes arrowBounce {
           0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.8; }
@@ -521,12 +525,23 @@ export default function HeroSection() {
         </div>
 
         {/* Scroll arrow */}
-        <div className="scroll-arrow">
+        <button
+          className="scroll-arrow"
+          aria-label="Scroll to about section"
+          onClick={() => {
+            const el = document.getElementById("about");
+            if (el) {
+              el.scrollIntoView({ behavior: "smooth" });
+            } else {
+              window.scrollBy({ top: window.innerHeight, behavior: "smooth" });
+            }
+          }}
+        >
           <svg width="24" height="40" viewBox="0 0 24 40" fill="none" xmlns="http://www.w3.org/2000/svg">
             <line x1="12" y1="0" x2="12" y2="30" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5"/>
             <polyline points="4,22 12,32 20,22" stroke="rgba(255,255,255,0.75)" strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
-        </div>
+        </button>
 
         {/* Right-side floating panels */}
         <div className="side-panels">
