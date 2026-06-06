@@ -416,7 +416,7 @@ export default function ProgramsSection() {
                 and scrambled it to make a type specimen book.
               </p>
             </div>
-          <a href="/register" className="glimpse-register-btn">Register Now</a>
+          <a className="glimpse-register-btn">Register Now</a>
           </div>
 
           <div className="ps-cards">

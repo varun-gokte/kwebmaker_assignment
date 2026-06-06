@@ -113,7 +113,7 @@ export default function ProfessionalsSection() {
               </div>
               <p>Lorem Ipsum has been the industry's standard dummy text, it has ever since the 1500s.</p>
             </div>
-            <a href="/register" className="paf-view-btn">View All</a>
+            <a className="paf-view-btn">View All</a>
           </div>
 
           <div className="paf-professionals-grid">

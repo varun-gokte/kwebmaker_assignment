@@ -534,7 +534,7 @@ export default function HeroSection() {
             </svg>
             <div className="nav-logo-line" />
           </div>
-          <a href="/register" className="nav-cta">Register Now</a>
+          <a className="nav-cta">Register Now</a>
         </nav>
 
         {/* Main hero content */}
@@ -551,7 +551,7 @@ export default function HeroSection() {
             <span>Deliver</span>
           </p>
           <div className="hero-register">
-            <a href="/register" className="register-btn">Register Now</a>
+            <a className="register-btn">Register Now</a>
           </div>
         </div>
 

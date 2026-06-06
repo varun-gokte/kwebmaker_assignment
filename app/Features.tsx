@@ -385,7 +385,7 @@ export default function FeaturesSection() {
             Key Features
             <span className="section-heading-dot" />
           </h2>
-          <a href="/register" className="features-register-btn">Register Now</a>
+          <a className="features-register-btn">Register Now</a>
         </div>
 
         <p className="features-subtitle">
@@ -434,7 +434,7 @@ export default function FeaturesSection() {
             A Glimpse of Excellence
             <span className="section-heading-dot" />
           </h2>
-          <a href="/register" className="glimpse-register-btn">Register Now</a>
+          <a className="glimpse-register-btn">Register Now</a>
         </div>
 
         <p className="glimpse-subtitle">
