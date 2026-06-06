@@ -270,7 +270,7 @@ export default function FacilitiesSection() {
                   name="Tennis"
                   tags={["9 Clay Courts", "4 Hard Courts"]}
                   description="Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
-                  image="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=500&h=500&fit=crop"
+                  image="/facility-1.png"
                 />
               </div>
               <div className="paf-tile-top-right">
@@ -278,7 +278,7 @@ export default function FacilitiesSection() {
                   name="Accommodation"
                   tags={["Hotel", "Studio Rooms"]}
                   description="Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
-                  image="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&h=500&fit=crop"
+                  image="/facility-2.png"
                 />
               </div>
 
@@ -289,7 +289,7 @@ export default function FacilitiesSection() {
                   name="Fitness"
                   tags={["Gym", "Fitness Classes"]}
                   description="Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
-                  image="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
+                  image="/facility-3.png"
                 />
               </div>
               <div className="paf-tile-bot-right">
@@ -298,7 +298,7 @@ export default function FacilitiesSection() {
                   name="Recovery"
                   tags={["Pool", "Spa"]}
                   description="Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
-                  image="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500&h=500&fit=crop"
+                  image="/facility-4.png"
                 />
               </div>
             </div>

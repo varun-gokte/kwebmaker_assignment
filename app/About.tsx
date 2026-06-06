@@ -18,8 +18,8 @@ const STATS: Stat[] = [
 ];
 
 // Typed hook — returns a ref for HTMLElement and a boolean inView flag
-function useInView<T extends HTMLElement>(threshold = 0.2): [RefObject<T>, boolean] {
-  const ref = useRef<T>(null);
+function useInView<T extends HTMLElement>(threshold = 0.2): [RefObject<T | null>, boolean] {
+  const ref = useRef<T | null>(null);
   const [inView, setInView] = useState(false);
 
   useEffect(() => {
@@ -92,24 +92,39 @@ export default function AboutSection() {
           padding: 4rem 2rem 2.5rem;
           max-width: 680px;
           margin: 0 auto;
+
+          font-family: 'Matter', sans-serif;
+          font-weight: 400;
+          font-size: 24px;
+          line-height: 1;
+          letter-spacing: 0;
+          text-align: center;
+
           opacity: 0;
           transform: translateY(20px);
           transition: opacity 0.7s 0.1s ease, transform 0.7s 0.1s ease;
         }
+
         .about-section.visible .about-banner {
           opacity: 1;
           transform: none;
         }
         .about-banner p {
-          font-family: 'Barlow', sans-serif;
-          font-size: clamp(0.9rem, 1.5vw, 1.05rem);
-          font-weight: 400;
+          font-family: inherit;
+          font-size: inherit;
+          font-weight: inherit;
+          line-height: inherit;
           color: #2a2a2a;
-          line-height: 1.75;
         }
         .about-banner p strong {
+          font-family: 'Matter', sans-serif;
+          font-weight: 700;
+          font-size: 24px;
+          line-height: 1;
+          letter-spacing: 0;
+          text-align: center;
+
           color: #7ab800;
-          font-weight: 600;
         }
 
         /* ── Tab nav ── */
@@ -177,27 +192,6 @@ export default function AboutSection() {
           transition: opacity 0.7s 0.35s ease, transform 0.7s 0.35s ease;
         }
         .about-section.visible .about-left { opacity: 1; transform: none; }
-
-        .about-heading {
-          font-family: 'Barlow', sans-serif;
-          font-size: 2rem;
-          font-weight: 700;
-          color: #1a1a1a;
-          margin-bottom: 0.2rem;
-          display: flex;
-          align-items: center;
-          gap: 0.2rem;
-        }
-        .about-heading-dot {
-          width: 7px;
-          height: 7px;
-          border-radius: 50%;
-          background: #7ab800;
-          display: inline-block;
-          margin-left: 2px;
-          margin-bottom: 14px;
-          flex-shrink: 0;
-        }
 
         .about-desc {
           font-size: 0.88rem;
@@ -297,12 +291,12 @@ export default function AboutSection() {
         {/* Watermark letter */}
         <div className="about-watermark" aria-hidden="true">A</div>
 
-        {/* Subtle vertical grid lines */}
+        {/* Subtle vertical grid lines
         <div className="about-grid-lines" aria-hidden="true">
           {[...Array(5)].map((_, i) => (
             <div key={i} className="about-grid-line" />
           ))}
-        </div>
+        </div> */}
 
         {/* Vision statement */}
         <div className="about-banner">
@@ -331,9 +325,9 @@ export default function AboutSection() {
         <div className="about-body">
           {/* Left */}
           <div className="about-left">
-            <h2 className="about-heading">
+            <h2 className="section-heading">
               About Us
-              <span className="about-heading-dot" />
+              <span className="section-heading-dot" />
             </h2>
             <p className="about-desc">
               To be the first venue in the world to have 60 multi surface courts at
@@ -355,7 +349,7 @@ export default function AboutSection() {
 
           {/* Right — photo grid (swap src with real images) */}
           <div className="about-right">
-            {["/about-1.jpg", "/about-2.jpg", "/about-3.jpg", "/about-4.jpg"].map(
+            {["/about-1.png", "/about-2.png", "/about-3.png", "/about-4.png"].map(
               (src, i) => (
                 <div key={i} className="photo-cell">
                   <img

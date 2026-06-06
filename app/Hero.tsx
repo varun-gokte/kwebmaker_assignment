@@ -117,7 +117,7 @@ export default function HeroSection() {
         .hero-bg {
           position: absolute;
           inset: 0;
-          background: url('/hero-bg.jpg') center/cover no-repeat;
+          background: url('/hero.gif') center/cover no-repeat;
           /* Fallback gradient while image loads */
           background-color: #1a2a1a;
         }
@@ -163,8 +163,8 @@ export default function HeroSection() {
         }
         .nav-cta {
           background: #fff;
-          border: 1.5px solid #ccc;
-          border-radius: 4px;
+          border: 1.5px solid rgba(168,200,50,0.85);
+          border-radius: 20px;
           padding: 0.5rem 1.6rem;
           font-family: 'Barlow Condensed', sans-serif;
           font-size: 0.85rem;
@@ -196,38 +196,53 @@ export default function HeroSection() {
         }
 
         .hero-eyebrow {
-          font-family: 'Barlow Condensed', sans-serif;
-          font-size: 0.8rem;
-          font-weight: 400;
-          letter-spacing: 0.35em;
-          color: rgba(255,255,255,0.85);
+          font-family: 'Matter', sans-serif;
+          font-weight: 700;
+          font-size: 18px;
+          line-height: 1;
+          letter-spacing: 0.4em;
+          text-align: center;
           text-transform: uppercase;
-          margin-bottom: 0.75rem;
+
+          color: rgba(255,255,255,0.85);
+
           opacity: 0;
           transform: translateY(12px);
-          transition: opacity 0.6s 0.1s ease, transform 0.6s 0.1s ease;
+          transition:
+            opacity 0.6s 0.1s ease,
+            transform 0.6s 0.1s ease;
         }
         .hero-title-line1 {
-          font-family: 'Bebas Neue', sans-serif;
-          font-size: clamp(2.8rem, 7vw, 6rem);
-          font-weight: 400;
-          color: #fff;
-          letter-spacing: 0.04em;
+          font-family: 'Matter', sans-serif;
+          font-weight: 300;
+          font-size: clamp(36px, 5vw, 50px);
           line-height: 1;
+          letter-spacing: 0;
+          text-align: center;
+          text-transform: uppercase;
+          color: #fff;
+
           opacity: 0;
           transform: translateY(16px);
-          transition: opacity 0.6s 0.25s ease, transform 0.6s 0.25s ease;
+          transition:
+            opacity 0.6s 0.25s ease,
+            transform 0.6s 0.25s ease;
         }
         .hero-title-line2 {
-          font-family: 'Bebas Neue', sans-serif;
-          font-size: clamp(3rem, 8vw, 6.8rem);
-          font-weight: 400;
-          color: #fff;
-          letter-spacing: 0.04em;
+          font-family: 'Matter', sans-serif;
+          font-weight: 700;
+          font-size: clamp(36px, 5vw, 50px);
           line-height: 1;
+          letter-spacing: 0;
+          text-align: center;
+          text-transform: uppercase;
+          color: #fff;
+
           opacity: 0;
           transform: translateY(16px);
-          transition: opacity 0.6s 0.4s ease, transform 0.6s 0.4s ease;
+          transition:
+            opacity 0.6s 0.4s ease,
+            transform 0.6s 0.4s ease;
         }
         .hero-title-line2 strong {
           font-weight: 400; /* Bebas has one weight; bold handled by a color swap */
@@ -246,19 +261,35 @@ export default function HeroSection() {
         }
 
         .hero-tagline {
-          font-family: 'Barlow Condensed', sans-serif;
-          font-size: 0.85rem;
-          font-weight: 600;
-          letter-spacing: 0.3em;
-          color: rgba(255,255,255,0.95);
+          font-family: 'Matter', sans-serif;
+          font-weight: 400;
+          font-size: 18px;
+          line-height: 1;
+          letter-spacing: 0.285em;
+          text-align: center;
           text-transform: uppercase;
+
+          color: rgba(255,255,255,0.95);
+
           display: flex;
           align-items: center;
           gap: 1rem;
+
           opacity: 0;
           transform: translateY(10px);
-          transition: opacity 0.5s 0.65s ease, transform 0.5s 0.65s ease;
-          background: linear-gradient(90deg, transparent 0%, rgba(140,190,25,0.82) 25%, rgba(155,205,30,0.88) 50%, rgba(140,190,25,0.82) 75%, transparent 100%);
+          transition:
+            opacity 0.5s 0.65s ease,
+            transform 0.5s 0.65s ease;
+
+          background: linear-gradient(
+            90deg,
+            transparent 0%,
+            rgba(140,190,25,0.82) 25%,
+            rgba(155,205,30,0.88) 50%,
+            rgba(140,190,25,0.82) 75%,
+            transparent 100%
+          );
+
           padding: 0.55rem 3rem;
           border-radius: 0;
         }
@@ -279,7 +310,7 @@ export default function HeroSection() {
         }
         .register-btn {
           display: inline-block;
-          border: 1.5px solid rgba(255,255,255,0.7);
+          border: 1.5px solid #A8C832D9;
           border-radius: 50px;
           padding: 0.8rem 2.4rem;
           font-family: 'Barlow Condensed', sans-serif;

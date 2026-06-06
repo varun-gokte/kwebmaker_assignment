@@ -8,19 +8,19 @@ const professionals = [
     name: "Craig Tley",
     title: "CEO Tennis Australia &",
     subtitle: "Australian Open",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=face",
+    image: "/professional-1.png",
   },
   {
     name: "Stephen Farrow",
     title: "Director - Tournament, Players &",
     subtitle: "International Relations",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
+    image: "/professional-2.png",
   },
   {
     name: "Cameron Pearson",
     title: "Asset Major Events",
     subtitle: "Tennis Australia",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face",
+    image: "/professional-3.png",
   },
 ];
 
@@ -93,7 +93,6 @@ const SECTION_CSS = `
 `;
 
 export default function ProfessionalsSection() {
-  const [hoveredPro, setHoveredPro] = useState<number | null>(null);
 
   return (
     <>
@@ -122,8 +121,6 @@ export default function ProfessionalsSection() {
               <div
                 key={i}
                 className="paf-professional-card"
-                onMouseEnter={() => setHoveredPro(i)}
-                onMouseLeave={() => setHoveredPro(null)}
               >
                 <div className="paf-pro-image-wrap">
                   <img src={pro.image} alt={pro.name} />

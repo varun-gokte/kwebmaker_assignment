@@ -27,8 +27,8 @@ const FEATURES_RIGHT: Feature[] = [
 ];
 
 // ── Hook ───────────────────────────────────────────────────────────────────
-function useInView<T extends HTMLElement>(threshold = 0.15): [RefObject<T>, boolean] {
-  const ref = useRef<T>(null);
+function useInView<T extends HTMLElement>(threshold = 0.15): [RefObject<T | null>, boolean] {
+  const ref = useRef<T | null>(null);
   const inViewRef = useRef(false);
 
   useEffect(() => {
@@ -179,26 +179,6 @@ export default function FeaturesSection() {
         }
         .features-section.visible .features-header { opacity: 1; transform: none; }
 
-        .features-title {
-          font-family: 'Barlow', sans-serif;
-          font-size: 1.9rem;
-          font-weight: 700;
-          color: #1a1a1a;
-          display: flex;
-          align-items: center;
-          gap: 3px;
-        }
-        .features-title-dot {
-          width: 7px;
-          height: 7px;
-          border-radius: 50%;
-          background: #7ab800;
-          display: inline-block;
-          margin-left: 3px;
-          margin-bottom: 16px;
-          flex-shrink: 0;
-        }
-
         .features-register-btn {
           display: inline-block;
           background: #7ab800;
@@ -289,26 +269,6 @@ export default function FeaturesSection() {
           transition: opacity 0.6s 0.1s ease, transform 0.6s 0.1s ease;
         }
         .glimpse-section.visible .glimpse-header { opacity: 1; transform: none; }
-
-        .glimpse-title {
-          font-family: 'Barlow', sans-serif;
-          font-size: 1.9rem;
-          font-weight: 700;
-          color: #1a1a1a;
-          display: flex;
-          align-items: center;
-          gap: 3px;
-        }
-        .glimpse-title-dot {
-          width: 7px;
-          height: 7px;
-          border-radius: 50%;
-          background: #7ab800;
-          display: inline-block;
-          margin-left: 3px;
-          margin-bottom: 16px;
-          flex-shrink: 0;
-        }
 
         .glimpse-register-btn {
           display: inline-block;
@@ -421,9 +381,9 @@ export default function FeaturesSection() {
         </div>
 
         <div className="features-header">
-          <h2 className="features-title">
+          <h2 className="section-heading">
             key Features
-            <span className="features-title-dot" />
+            <span className="section-heading-dot" />
           </h2>
           <a href="/register" className="features-register-btn">Register Now</a>
         </div>
@@ -470,9 +430,9 @@ export default function FeaturesSection() {
         </div>
 
         <div className="glimpse-header">
-          <h2 className="glimpse-title">
+          <h2 className="section-heading">
             A Glimpse of Excellence
-            <span className="glimpse-title-dot" />
+            <span className="section-heading-dot" />
           </h2>
           <a href="/register" className="glimpse-register-btn">Register Now</a>
         </div>
@@ -482,7 +442,7 @@ export default function FeaturesSection() {
         </p>
 
         <div className="glimpse-photos">
-          {["/glimpse-1.jpg", "/glimpse-2.jpg"].map((src, i) => (
+          {["/glimpse-1.png", "/glimpse-2.png"].map((src, i) => (
             <div key={i} className="glimpse-photo">
               <img
                 src={src}

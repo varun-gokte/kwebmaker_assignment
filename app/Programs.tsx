@@ -21,17 +21,17 @@ const programs: ProgramCard[] = [
   {
     title: "Academy",
     subtitle: "Live and train with us",
-    image: "https://images.unsplash.com/photo-1545809074-59472b3f5ecc?w=600&q=80",
+    image: "/program-1.png",
   },
   {
     title: "Camps",
     subtitle: "Train like a champion",
-    image: "https://images.unsplash.com/photo-1526232373133-0de1de8feef2?w=600&q=80",
+    image: "program-2.png",
   },
   {
     title: "Performance",
     subtitle: "Elevate your game with us",
-    image: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=600&q=80",
+    image: "/program-3.png",
   },
 ];
 
@@ -180,23 +180,6 @@ export default function ProgramsSection() {
           margin-bottom: 10px;
         }
 
-        .ps-programs__heading {
-          font-size: 2rem;
-          font-weight: 900;
-          line-height: 1.15;
-          letter-spacing: -0.01em;
-        }
-
-        .programs-title-dot {
-          width: 7px;
-          height: 7px;
-          border-radius: 50%;
-          background: #7ab800;
-          display: inline-block;
-          margin-left: 3px;
-          margin-bottom: 16px;
-          flex-shrink: 0;
-        }
 
         .ps-programs__body {
           font-size: 0.875rem;
@@ -339,37 +322,53 @@ export default function ProgramsSection() {
         }
 
         .ps-launch__tag {
-          font-size: 0.7rem;
-          font-weight: 700;
-          letter-spacing: 0.18em;
+          font-family: 'Matter', sans-serif;
+          font-weight: 300;
+          font-size: 25px;
+          line-height: 1;
+          letter-spacing: 0;
           text-transform: uppercase;
+
           color: rgba(255,255,255,0.55);
-        }
+          }
 
         .ps-launch__name {
-          font-size: 1.5rem;
-          font-weight: 800;
+          font-family: 'Matter', sans-serif;
+          font-weight: 700;
+          font-size: 40px;
+          line-height: 1;
+          letter-spacing: 0;
+          text-transform: capitalize;
+
           color: #fff;
-          line-height: 1.25;
         }
 
         .ps-launch__conn-label {
-          font-size: 0.72rem;
-          font-weight: 700;
+          font-family: 'Matter', sans-serif;
+          font-weight: 500;
+          font-size: 25px;
+          line-height: 1;
+          letter-spacing: 0;
+
           color: rgba(255,255,255,0.75);
-          letter-spacing: 0.1em;
-          text-transform: uppercase;
           margin-top: 4px;
         }
 
         /* connectivity list */
         .ps-connectivity { display: flex; flex-direction: column; gap: 11px; }
 
-        .conn-row { display: flex; align-items: center; gap: 8px; }
+        .conn-row { display: flex; align-items: center; gap: 8px; padding:10px }
 
         .conn-name {
-          font-size: 0.78rem;
+          font-family: 'Matter', sans-serif;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 23px;
+          letter-spacing: 0;
+          text-transform: capitalize;
+
           color: rgba(255,255,255,0.95);
+
           white-space: nowrap;
           overflow: hidden;
           text-overflow: ellipsis;
@@ -380,14 +379,19 @@ export default function ProgramsSection() {
           flex: 1;
           border-bottom: 1px dotted rgba(255,255,255,0.4);
           min-width: 20px;
-          max-width: 72px;
+          max-width: 132px;
           margin-bottom: 2px;
         }
 
         .conn-dist {
-          font-size: 0.75rem;
+          font-family: 'Matter', sans-serif;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 23px;
+          letter-spacing: 0;
+
           color: rgba(255,255,255,0.9);
-          font-weight: 600;
+
           white-space: nowrap;
         }
 
@@ -403,8 +407,8 @@ export default function ProgramsSection() {
           <div className="ps-programs__top">
             <div className="ps-programs__left">
               <div className="ps-programs__heading-wrap">
-                <h2 className="ps-programs__heading">Programs</h2>
-            <span className="programs-title-dot" />
+                <h2 className="section-heading">Programs</h2>
+            <span className="section-heading-dot" />
               </div>
               <p className="ps-programs__body">
                 Lorem Ipsum has been the industry's standard dummy text ever
@@ -442,7 +446,7 @@ export default function ProgramsSection() {
 
           <div className="ps-launch__photo">
             <img
-              src="https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1200&q=80"
+              src="/program-4.png"
               alt="Hunter Valley aerial view"
             />
           </div>
