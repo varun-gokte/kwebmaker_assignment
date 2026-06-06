@@ -382,7 +382,7 @@ export default function FeaturesSection() {
 
         <div className="features-header">
           <h2 className="section-heading">
-            key Features
+            Key Features
             <span className="section-heading-dot" />
           </h2>
           <a href="/register" className="features-register-btn">Register Now</a>

@@ -126,57 +126,57 @@ const SECTION_CSS = `
     pointer-events: none;
   }
 
-  /* ── TILES GRID ──
-     5-column grid:
-     Top row:    cols 1–2 and 3–4 (left-aligned, col 5 empty)
-     Bottom row: cols 2–3 and 4–5 (midpoints align with gap between top tiles)
-  */
-  .paf-tiles-grid {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: auto auto;
-    padding: 0 80px;
-    column-gap: 16px;
-    row-gap: 0;
-  }
+    /* ── TILES GRID ──
+      5-column grid:
+      Top row:    cols 1–2 and 3–4 (left-aligned, col 5 empty)
+      Bottom row: cols 2–3 and 4–5 (midpoints align with gap between top tiles)
+    */
+    .paf-tiles-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: auto auto;
+      padding: 0 80px;
+      column-gap: 16px;
+      row-gap: 0;
+    }
 
-  .paf-tile-top-left  { grid-column: 1 / 3; grid-row: 1; }
-  .paf-tile-top-right { grid-column: 3 / 5; grid-row: 1; }
+    .paf-tile-top-left  { grid-column: 1 / 3; grid-row: 1; }
+    .paf-tile-top-right { grid-column: 3 / 5; grid-row: 1; }
 
-  .paf-tile-bot-left  { grid-column: 2 / 4; grid-row: 2; margin-top: 60px; }
-  .paf-tile-bot-right { grid-column: 4 / 6; grid-row: 2; margin-top: 60px; }
+    .paf-tile-bot-left  { grid-column: 2 / 4; grid-row: 2; margin-top: 60px; }
+    .paf-tile-bot-right { grid-column: 4 / 6; grid-row: 2; margin-top: 60px; }
 
-  /* ── INDIVIDUAL TILE ── */
-  .paf-facility-tile {
-    background: transparent;
-    border-radius: 6px;
-    overflow: hidden;
-    cursor: pointer;
-    transition: transform 0.2s;
-  }
-  .paf-facility-tile:hover { transform: translateY(-3px); }
+    /* ── INDIVIDUAL TILE ── */
+    .paf-facility-tile {
+      background: transparent;
+      border-radius: 6px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .paf-facility-tile:hover { transform: translateY(-3px); }
 
-  .paf-tile-img-wrap {
-    position: relative;
-    width: 75%;
-    aspect-ratio: 4/3;
-    overflow: hidden;
-    background: #ccc;
-  }
-  .paf-tile-img-wrap img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.45s ease;
-  }
+    .paf-tile-img-wrap {
+      position: relative;
+      width: 75%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      background: #ccc;
+    }
+    .paf-tile-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
 
-  .paf-tile-body {
-    padding: 14px 16px 16px;
-    background: transparent;
-  }
+    .paf-tile-body {
+      padding: 14px 16px 16px;
+      background: transparent;
+    }
 
   .paf-tile-name {
     font-family: 'Libre Baskerville', serif;
@@ -210,6 +210,39 @@ const SECTION_CSS = `
     margin: 0;
     line-height: 1.55;
   }
+
+  /* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .paf-tiles-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    padding: 0 20px;
+    column-gap: 12px;
+  }
+
+  /* Reset all grid placements to a clean 2-col layout */
+  .paf-tile-top-left  { grid-column: 1 / 2; grid-row: 1; }
+  .paf-tile-top-right { grid-column: 2 / 3; grid-row: 1; }
+  .paf-tile-bot-left  { grid-column: 1 / 2; grid-row: 2; margin-top: 24px; }
+  .paf-tile-bot-right { grid-column: 2 / 3; grid-row: 2; margin-top: 24px; }
+
+  /* Let image fill the full tile width on small screens */
+  .paf-tile-img-wrap {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .paf-tiles-grid {
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+  }
+
+  .paf-tile-top-left  { grid-column: 1; grid-row: 1; }
+  .paf-tile-top-right { grid-column: 1; grid-row: 2; }
+  .paf-tile-bot-left  { grid-column: 1; grid-row: 3; margin-top: 16px; }
+  .paf-tile-bot-right { grid-column: 1; grid-row: 4; margin-top: 16px; }
+}
 
   /* Light variant for bottom tiles */
   .paf-tile-light .paf-tile-name { color: var(--paf-navy); }
